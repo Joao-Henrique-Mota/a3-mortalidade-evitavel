@@ -1,0 +1,9 @@
+modelo,r2,n
+A_so_socioeconomico,0.1068,5570
+B_com_regiao,0.1356,5570
+C_ponderado_pop,0.2609,5570
+D_externas,0.1517,5570
+D_nao_transmissiveis,0.1285,5570
+D_infecciosas,0.0894,5570
+E_corrigida_mal_def,0.0831,5570
+F_so_regiao,0.0391,5570

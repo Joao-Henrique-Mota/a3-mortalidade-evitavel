@@ -1,0 +1,47 @@
+{
+  "populacao_idade_tracos_convertidos_em_zero": 0,
+  "populacao_idade_ausentes": 0,
+  "renda_tracos_convertidos_em_zero": 0,
+  "renda_ausentes": 0,
+  "alfabetizacao_tracos_convertidos_em_zero": 0,
+  "alfabetizacao_ausentes": 0,
+  "esgoto_tracos_convertidos_em_zero": 4334,
+  "esgoto_ausentes": 0,
+  "esgoto_municipios_soma_diverge_total": 0,
+  "pib_tracos_convertidos_em_zero": 0,
+  "pib_ausentes": 0,
+  "municipios_sem_idhm_2010": [
+    "Mojuí dos Campos - PA",
+    "Nazária - PI",
+    "Pescaria Brava - SC",
+    "Balneário Rincão - SC",
+    "Pinto Bandeira - RS",
+    "Paraíso das Águas - MS"
+  ],
+  "sim_2022_2024_obitos_5_74": 2483838,
+  "sim_obitos_sem_municipio_correspondente": 3233,
+  "sim_codigos_sem_correspondencia": {
+    "330000": 975,
+    "350000": 679,
+    "310000": 393,
+    "290000": 332,
+    "260000": 193,
+    "410000": 143,
+    "520000": 106,
+    "130000": 77,
+    "320000": 73,
+    "210000": 65,
+    "150000": 46,
+    "250000": 32,
+    "420000": 25,
+    "220000": 25,
+    "110000": 23
+  },
+  "base_linhas": 5570,
+  "base_colunas": 34,
+  "serie_linhas": 2021,
+  "serie_colunas": 5,
+  "ausentes_por_coluna": {
+    "idhm_2010": 6
+  }
+}

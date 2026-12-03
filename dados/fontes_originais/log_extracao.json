@@ -1,0 +1,1019 @@
+{
+  "downloads": [
+    {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9514/metadados",
+      "quando_utc": "2026-11-27T01:54:33.628822+00:00",
+      "bytes": 8542,
+      "sha256": "1d049151ee97b2f42705a7a53cead75fbe2cc6e63f528cafe548655823a6e911"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2011/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:34.031122+00:00",
+      "bytes": 287181,
+      "sha256": "38f7ef56e0f4e7d47bc08a8a8bcf098e593560346ac8825bba3c911cd9d88127"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2012/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:35.200164+00:00",
+      "bytes": 121110,
+      "sha256": "0407f9c629a05ad30b4be31d42e3fc309bce9f4be3fb753e843d0163eca36434"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2013/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:36.782343+00:00",
+      "bytes": 338995,
+      "sha256": "b1c319518a253871549f283c6e217f1ae8501163b2434509b1780cc90936ea20"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2014/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:37.326613+00:00",
+      "bytes": 82316,
+      "sha256": "14a43f5e13a42bbe657eeb473fc24af3fca92fadb5f8eaa25b69a6394982ba43"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2015/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:38.284543+00:00",
+      "bytes": 790800,
+      "sha256": "1e36498bfe0e71e59c361e712c3b8555880333ae94c3c5727f8e5e65dc1a21b5"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2016/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:44.532762+00:00",
+      "bytes": 87985,
+      "sha256": "0a14b142f4d284acf17e54fc7691745ab551bd8dc33edc787f3df57b7ba6f5d3"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2017/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:45.500118+00:00",
+      "bytes": 765496,
+      "sha256": "ddaca57593c1c2e4f015864d24e976962a67ed97143c637b041310af4db1926b"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2021/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:46.494309+00:00",
+      "bytes": 1197019,
+      "sha256": "167b9df090a9ea5f25abc1145685c5fd5802c7430199838bfbc4150cc5ced91e"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2022/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:47.474405+00:00",
+      "bytes": 1237201,
+      "sha256": "715e351274d14baacb320a56bf7b808d6dc62f289cbe6c2a15e602909339078a"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2023/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:48.134673+00:00",
+      "bytes": 1002251,
+      "sha256": "fd02b44170192448d4352639da4d0ecdcdf7683ada1191d79a308c960d3c2765"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2024/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:49.155111+00:00",
+      "bytes": 915272,
+      "sha256": "c41ad99cf4aff2844902e29e85d5b767c83daaec9151c57d4b748b207768eb03"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2025/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:50.048827+00:00",
+      "bytes": 1219695,
+      "sha256": "ee7eb377f9af328b5e493b2512312b74e4045898e5c9a7e1e57d703c59e64756"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2026/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:51.081614+00:00",
+      "bytes": 1010848,
+      "sha256": "ca61e708238a8895b111d44e55234cb1e6ec4f253e8c77b8eb66baed09e68b86"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2027/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:52.723498+00:00",
+      "bytes": 560076,
+      "sha256": "0862f3fb8b004bf6bf97fe9600f4505f3ac5d043a0e07d75fea13b31d03cb42e"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2028/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:53.730364+00:00",
+      "bytes": 412162,
+      "sha256": "7a4c4bd545654ed928369cc56bf0152db439246bea06ad9dcdde0186b3b97147"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2029/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:54:59.249086+00:00",
+      "bytes": 2279167,
+      "sha256": "8baa111ef56d39b56e6337b5c5cbfec95d530062b1b672d12d54227603c18492"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2031/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:01.503441+00:00",
+      "bytes": 4676838,
+      "sha256": "95f1ca715b32d08ff9913312c47ada8318b517871ca7f1244c77a4deb110f041"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2032/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:02.074417+00:00",
+      "bytes": 428446,
+      "sha256": "7e8536cb1bada7a95c343aef4ddb157e947bda71ade7d7b4ecaba7f481377a25"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2033/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:03.046795+00:00",
+      "bytes": 505574,
+      "sha256": "d2a9df6b9b762e492185a9094d36ecf9104efa7aa1687dd1cd88cd1be0711d63"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2035/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:04.950341+00:00",
+      "bytes": 3526287,
+      "sha256": "e615eca730a742a7bb77e7cbde584aac1382c4a8f0d623690306edc4658455cf"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2041/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:06.566589+00:00",
+      "bytes": 2188390,
+      "sha256": "70ff16b333605d79a6ba7617dd8ab6cee8fd82a9f771f694abccbe099c5f1094"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2042/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:07.764319+00:00",
+      "bytes": 1613357,
+      "sha256": "1dc98d841ea72775c7370c524dfd740f8262496c041fd5929017b2051dc13186"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2043/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:09.335299+00:00",
+      "bytes": 2724358,
+      "sha256": "5f5bf7022cf2024d3b3e1f4e876578eb41ef82252f0c6f52a518bfa32cab0da5"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2050/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:10.224238+00:00",
+      "bytes": 432389,
+      "sha256": "c32a13fad3330ee148c7a28cc77fba7262484d5a389e2479c7a3860ea6be2f7a"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2051/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:10.948433+00:00",
+      "bytes": 775443,
+      "sha256": "bb239b88cfe3d4188718a714655df0c5ed16960644b2df0704ad87fcfa40e52e"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2052/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:12.036885+00:00",
+      "bytes": 1349314,
+      "sha256": "29d34efa28351f40c1aeee783a70a881797e59acd97377eec845e9e3943cf64d"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/in%20n3%2053/v/allxp/p/2022/c287/93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097",
+      "quando_utc": "2026-11-27T01:55:12.414177+00:00",
+      "bytes": 6026,
+      "sha256": "f71bfa2d77334644ecb18552e35072e2e13a2ea593142b01251faee46a4fb820"
+    },
+    {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9543/metadados",
+      "quando_utc": "2026-11-27T01:55:13.507238+00:00",
+      "bytes": 4550,
+      "sha256": "2676a4e3b5cd49cee36560abfd2719d948938f706805c00d3acd9463f765a597"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2011/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:14.395261+00:00",
+      "bytes": 22643,
+      "sha256": "7998877ebf1550c4077d28e6ba0dc5714ef6745570329ddc4b30de478757b74a"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2012/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:14.691976+00:00",
+      "bytes": 9826,
+      "sha256": "576f855b94bca2ade00af58e5f9aaa17d17e17ad2da2b35403795de5edacd7b0"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2013/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:15.235513+00:00",
+      "bytes": 26645,
+      "sha256": "a6a157a08c36ed0bf394ef963fa95f7856625c5696dec3e1e4425cd07fd75d66"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2014/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:15.640567+00:00",
+      "bytes": 6835,
+      "sha256": "8ae522bb3540bf50e79213b5d9f67d5070ca4969aaaf0b791e1eb6b637d05cca"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2015/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:16.058436+00:00",
+      "bytes": 61483,
+      "sha256": "b441db4ef6ae422122bb0c750fb2e06f3986c0ab664cc6f826a408011d5ac916"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2016/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:16.416768+00:00",
+      "bytes": 7273,
+      "sha256": "153f2cb5254a3b86cfeeef78bdfc190ac2663516fd4bdaf81e2b9ca8ba1ec15c"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2017/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:16.756447+00:00",
+      "bytes": 59621,
+      "sha256": "663777088e6d560b25455dd7bc3a1ab637d8a3c92f80f5c7ad7bf6147d85fba3"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2021/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:17.266824+00:00",
+      "bytes": 92842,
+      "sha256": "4fbcbc643be06bbcfd1841dab00fab913d8fa365fb0b3cbfc023788d27d4b961"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2022/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:17.805281+00:00",
+      "bytes": 96018,
+      "sha256": "e68feebd540dffa0fb1931a10f01abae1adf0a67859eb1b8218170d4a6dc42bb"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2023/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:18.451647+00:00",
+      "bytes": 77862,
+      "sha256": "db1eaf84c0eccacaaeb48fc76cc4ddcc9b717128155e9726afb8c554d7637dda"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2024/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:19.370891+00:00",
+      "bytes": 71192,
+      "sha256": "97f739af7555c98014034cfd1dd9538ec118b5fc7dddeaef5fb71f498bbd0cec"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2025/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:19.889656+00:00",
+      "bytes": 94720,
+      "sha256": "1964af71471015c70a3077f68a0cf4960c297a5aadb55240ccc3df1827bb4623"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2026/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:20.462782+00:00",
+      "bytes": 78505,
+      "sha256": "fb675525ec961e378e35283a314cb8e861fa60c7bdfdfad199cdeaeaf86bdf44"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2027/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:20.916726+00:00",
+      "bytes": 43717,
+      "sha256": "fd9c8115c911ffd9d8c8377e55e21e62a63067886e1813514906a5232b61747d"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2028/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:21.256386+00:00",
+      "bytes": 32299,
+      "sha256": "5e80d42bdf8ebf649e07a477d0d5efc050f3746d674ff13764c33945db44fbf9"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2029/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:21.968810+00:00",
+      "bytes": 176455,
+      "sha256": "c40ee8f36f2ef7246f1fd38b8b084548574927b235ddc96cee3514d502e3b038"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2031/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:23.394259+00:00",
+      "bytes": 361723,
+      "sha256": "b10e6341f7d540bdd9e1c44817fa349181b56101551c26ac9ec3dcc3f14765e1"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2032/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:24.534402+00:00",
+      "bytes": 33543,
+      "sha256": "12323578f4b78c9448cdf504114a568f28e93db2bb21ff887b985693c1f087b8"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2033/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:25.132034+00:00",
+      "bytes": 39457,
+      "sha256": "f2252c8178fa365117ff1c0918f3a98f62cd162c25d0dd2cee1c17f900cdf3a3"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2035/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:26.259448+00:00",
+      "bytes": 272758,
+      "sha256": "837cd490b41a2b4d9beeb36771bc4ff38d68ce2660f6f1f615d860d3ea633309"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2041/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:26.992749+00:00",
+      "bytes": 169489,
+      "sha256": "a2b55fe00d70f7891e9124cc2a28e2c51305a64de51df1720a322dd9d1da75e4"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2042/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:27.749913+00:00",
+      "bytes": 125109,
+      "sha256": "d543705923c3dceec7efaa0e47aee1c1fc974c8555862e6ea13c6314ba84c1f5"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2043/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:28.785923+00:00",
+      "bytes": 210944,
+      "sha256": "44335f918fe0a10acd7ab3973de99062a35080d48e96081f182506b01eacda1d"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2050/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:29.126098+00:00",
+      "bytes": 33867,
+      "sha256": "b97191ae16e62ca0682c4d5e1ca599aa3462b9250cee47fe1670f794c47733b1"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2051/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:29.696409+00:00",
+      "bytes": 60356,
+      "sha256": "9b94453301dd4a7f892e27ccf9f771f91856f74c80fdcf60001ac7a0abe0cabe"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2052/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:30.526951+00:00",
+      "bytes": 104697,
+      "sha256": "98eb4d2ca8cae4cbad7afd116bb6b5045b60ab7b9f83b8c3d8b7c77a0afdf52b"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/9543/n6/in%20n3%2053/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:30.908473+00:00",
+      "bytes": 940,
+      "sha256": "32a89527fec23b8d37385043e62041ec5ce73e6ebb3e41a04ca2418b473bb67e"
+    },
+    {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6805/metadados",
+      "quando_utc": "2026-11-27T01:55:31.307199+00:00",
+      "bytes": 1517,
+      "sha256": "a5f845be6d9b2c63a8a9084d92215d1e434b5e0a763bebf281f89cae5ad80bf6"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2011/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:32.031275+00:00",
+      "bytes": 183445,
+      "sha256": "7a1d2bd483eb00c554ad39ac032110762f5572a0df9af5bba77c859e629821b4"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2012/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:32.374783+00:00",
+      "bytes": 77500,
+      "sha256": "497a3049e5f10d5fc88f4b50a5b5affef71a2b6174cbb908b2e1caeabe59b7fa"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2013/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:32.699348+00:00",
+      "bytes": 216538,
+      "sha256": "db26bec9197f4d07267c0eeb6c5f935c17d7a6d473f738014c2221eb889d36d3"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2014/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:32.989364+00:00",
+      "bytes": 52647,
+      "sha256": "c535933ae2ee8f1df1ea56b20a85d8f790de88fccd8bc8b9e54a6069fabe33db"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2015/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:33.429407+00:00",
+      "bytes": 505138,
+      "sha256": "003b10c585e2da5408674e7e170864b076ac6fb14073bce18572a0c554bbfa73"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2016/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:34.122764+00:00",
+      "bytes": 56272,
+      "sha256": "fc303cf711c74c7af01224867c40e5fe38635e19650048bba7148c60840cf9e4"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2017/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:35.034802+00:00",
+      "bytes": 488912,
+      "sha256": "f0e96a030970f610360d61a16619d23f4e5cfd11ec39d20c0d01dec12116fbf2"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2021/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:35.647790+00:00",
+      "bytes": 764976,
+      "sha256": "0a54b6b4de6b13bbdd9ef10cdcbc4995410d402fdece7308fbb40b874ebe0b39"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2022/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:36.596319+00:00",
+      "bytes": 790738,
+      "sha256": "e3103ab6574cd7879f6b506a7e36fe80222d93ea7757202d620a727d2dd76a20"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2023/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:37.450976+00:00",
+      "bytes": 639943,
+      "sha256": "87fca658d78fc9d77e33f5f92c4627a097d2dc5ba8adcc5c5f4815a7a585a34d"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2024/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:38.142157+00:00",
+      "bytes": 584690,
+      "sha256": "fada3d863f4cee66aec1ffebfe41e9ebe2942ac8b35a0d8e7844c30ce1e0ce1b"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2025/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:39.879902+00:00",
+      "bytes": 779193,
+      "sha256": "f0f9bbb78481fa1b5cf0cc05a4dee010f83d98882953bf74fa0711fed5820715"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2026/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:41.009614+00:00",
+      "bytes": 645939,
+      "sha256": "0e2f19181c2642d5427a348f650c40dd82ae5efbf50826b6e16b3d5973875fee"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2027/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:41.740203+00:00",
+      "bytes": 357940,
+      "sha256": "4ab26670e50a24b81deb1dca8da78b364f23a484ff4a537fcced525ba880a29d"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2028/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:42.585561+00:00",
+      "bytes": 263476,
+      "sha256": "47982d9e273b5f00076599cd5bfc4e437fabf8e8758d64efde05ed438e32dd92"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2029/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:43.575718+00:00",
+      "bytes": 1455484,
+      "sha256": "6127579f92d2801ceaac12bc05e63b2b779a426191e2282a3f01b6cbb74b83a6"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2031/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:45.019494+00:00",
+      "bytes": 2987037,
+      "sha256": "9bb94a747ed63cb429d55736067d6814f26268e5680c2ebf9a819502d7f75c52"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2032/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:45.433374+00:00",
+      "bytes": 273858,
+      "sha256": "d10c76c205c8df6277c32aeb9b78e3c93f30d2d605d911d7376b0b0347a5d636"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2033/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:46.022929+00:00",
+      "bytes": 323129,
+      "sha256": "be682acb8cb7bd6fef0a191918769b4c1d5dcc113a59c2013cc1bc0eb17b21fc"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2035/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:47.144504+00:00",
+      "bytes": 2250013,
+      "sha256": "750a30903cb5df75080c1a268003e78ed034e648616abf6b5d2afe08175c60a7"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2041/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:51.178964+00:00",
+      "bytes": 1396914,
+      "sha256": "7ca2c2de61d81171a01f3a8c756234d31a567b116108111e25bf57699cb81be7"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2042/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:51.806383+00:00",
+      "bytes": 1029779,
+      "sha256": "a910dc248c9ca360b326b9c4da59dc1a77ac732ceb30e008bbec1da41b440e85"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2043/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:52.939559+00:00",
+      "bytes": 1739487,
+      "sha256": "fc797b97530835d60febbde377cedfa18780d7ae1dd28ffb8eb96229fe785723"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2050/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:53.770447+00:00",
+      "bytes": 276021,
+      "sha256": "0a820d4b0e41c1e8b3c3f993463b7974a5faf52deb5d58782b8d8e54ad3c16a7"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2051/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:54.280671+00:00",
+      "bytes": 495104,
+      "sha256": "73537d9167c96dfa58386923d869dede32cabd859f2ea11f70f6c2864af284d6"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2052/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:54.680462+00:00",
+      "bytes": 861191,
+      "sha256": "8cf74e45b900a85ba5cfcdc97c65a017fdf0092d9702482333e9d4f8b8697756"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/in%20n3%2053/v/allxp/p/2022/c11558/46292,46290,72110,72111,72112,72113,92858,72114,72115,92861",
+      "quando_utc": "2026-11-27T01:55:55.058596+00:00",
+      "bytes": 3939,
+      "sha256": "1dd7ae9a38549ea919ebb175ad6293c916df8f6038b02f17694a0eaffcb9870b"
+    },
+    {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10295/metadados",
+      "quando_utc": "2026-11-27T01:55:56.243870+00:00",
+      "bytes": 3885,
+      "sha256": "f2b5c37b22c1be08f968979a5663d76e2bc19c2ad4aece49f93ab72b64a9d746"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2011/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:56.912188+00:00",
+      "bytes": 94872,
+      "sha256": "3e625230d8bf4a9b8fb0e14bbc81d50a6990d1d506157292885de5e324b1d6bc"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2012/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:57.190849+00:00",
+      "bytes": 40270,
+      "sha256": "c8357bd6e83fbc38c9b1e791a2307729a67905dfc10adb6b3ab0c4099ada3172"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2013/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:57.544945+00:00",
+      "bytes": 112211,
+      "sha256": "c48de0b0f35f49e5bf4c0dc6d8c8162813a88387f2d209e7397d725c0de3264e"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2014/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:57.881241+00:00",
+      "bytes": 27537,
+      "sha256": "0ea6ab35168b1000928da6fdc97c3c65d5e6f12ae9aabcd55166e2345ade3d91"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2015/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:58.653533+00:00",
+      "bytes": 260780,
+      "sha256": "58cb55d60603ad4397ecb21f0f599b47ac4d8dc2fd4216dcf95abc9db258ffac"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2016/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:55:59.669171+00:00",
+      "bytes": 29388,
+      "sha256": "d67a5959f8b8f0728c11429f49b134e587701155f520369d3ced72dce3eaa2a0"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2017/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:00.109856+00:00",
+      "bytes": 252447,
+      "sha256": "b117c4dc545f4a7dd9a579e6e1bf4e7aaa2c96a6ad77a74ef8c8292f9a59bfa2"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2021/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:00.912666+00:00",
+      "bytes": 394012,
+      "sha256": "e9cf9d115c6c0296c77d53a0d4d1ddc0e207044881d0e0a27f31d9a0b0e99b71"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2022/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:01.587135+00:00",
+      "bytes": 407171,
+      "sha256": "bcf702195948491cdd07a2466269c316087bc3263ed65ef0ff28686d508a841c"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2023/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:03.289996+00:00",
+      "bytes": 331370,
+      "sha256": "b3f4f1dc5698672c297accc440e06be8fc35972fbf7143f8a705f3d58f71b12b"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2024/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:03.878413+00:00",
+      "bytes": 302158,
+      "sha256": "55177d065134950553d49fd47228459b5d49df004af13e3f2aa67abb8a361ce4"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2025/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:04.427886+00:00",
+      "bytes": 402762,
+      "sha256": "10489bd8c7bb438d2edfcbe3e885784465c6737aae2090ab347b5da528154670"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2026/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:05.302936+00:00",
+      "bytes": 333846,
+      "sha256": "aa1a16f9cf5282e9bafb73da5447f27f6a5240f139fd376e1405ef709e67d4eb"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2027/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:05.908410+00:00",
+      "bytes": 184877,
+      "sha256": "d7bff94e049e16b95f9cc82801b9c6ab4c4adf707caf7b50d7fd3f0446eebddf"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2028/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:06.316686+00:00",
+      "bytes": 136131,
+      "sha256": "4cba4963ec888b11058946f09f0e162526fb9b46a384ef46f2914b7965fcd419"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2029/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:07.444159+00:00",
+      "bytes": 752252,
+      "sha256": "bc918e9a68e64d1f7a1b1cc788b6e62807022ceb9a57f66c4da0acd9d7175ec2"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2031/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:08.752268+00:00",
+      "bytes": 1542731,
+      "sha256": "73c0cadd9e147781eaf14305c1ea0ed7197cfd9dcad885981654fbeee95da936"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2032/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:09.178328+00:00",
+      "bytes": 141601,
+      "sha256": "fba3f80ede4cb7819ed54dd4265651999f68530cc924c85c92c5b75b712ca75b"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2033/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:10.007190+00:00",
+      "bytes": 166902,
+      "sha256": "4e019ee0f55cd0e4477f1c7199dc3677dd3be09ee006420354a748f2e5eeee66"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2035/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:11.439580+00:00",
+      "bytes": 1164637,
+      "sha256": "289dc00195e1d10f92c95fb72b4135805f4cb38e242d70ccb3ec77fc01ccc203"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2041/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:12.500726+00:00",
+      "bytes": 722248,
+      "sha256": "22fb01ce25f1c42d5e6c114ee162ed541e174e47d56225f62e2fdfac883bfa41"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2042/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:13.453657+00:00",
+      "bytes": 533152,
+      "sha256": "0d306ddc6e99102160b58a80fcd6f84061e0edf3ff1982f7adfe3905145dca54"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2043/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:14.558858+00:00",
+      "bytes": 899354,
+      "sha256": "184edb9cdb322619d94cf729c141bf732efbf60129a8979f11453495dad7c808"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2050/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:15.026301+00:00",
+      "bytes": 143098,
+      "sha256": "10c985d987cf9d9c2d65ff22e913f3a6505438626beb22e84519eccccb5b1a83"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2051/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:15.705363+00:00",
+      "bytes": 255953,
+      "sha256": "26d2293ea9c6461b88b309efadb7f6b155e5fabd801c2c4a27e3e60d55a6ec35"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2052/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:16.238683+00:00",
+      "bytes": 445440,
+      "sha256": "c10c17292e747cebfc41d75d84ae8e27c12bf8b0ff224311fe5c59a35053e462"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/in%20n3%2053/v/allxp/p/2022",
+      "quando_utc": "2026-11-27T01:56:16.676870+00:00",
+      "bytes": 2339,
+      "sha256": "eb148491d1a4c3abd392cff0550b4255e40cad28a981342ac0509315d86ecf41"
+    },
+    {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/5938/metadados",
+      "quando_utc": "2026-11-27T01:56:17.283384+00:00",
+      "bytes": 12058,
+      "sha256": "095d618c940e99bf0bae617cb1e5b081da2394fa1dbd16c00cd44f805cdb35a4"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2011/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:17.541471+00:00",
+      "bytes": 15208,
+      "sha256": "adc914d7352d363c2f6201dd47f5ebc0261b8ee82dd7d5fa2facc5c19e0078a4"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2012/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:17.788881+00:00",
+      "bytes": 6582,
+      "sha256": "a36b10130637e38d2c4ef28e1d97c410498c400b5217f505f7c0884d2d8ef10d"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2013/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:18.063697+00:00",
+      "bytes": 17806,
+      "sha256": "d842e1888c1a7302d269ade1eaed45274fb1a7fc65e3227695b18b8ead41ea65"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2014/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:18.420237+00:00",
+      "bytes": 4569,
+      "sha256": "cbaab674d7c02f59a4f966d0fc0242b96d4794451822d4b36872ea4c844c74ad"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2015/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:18.734396+00:00",
+      "bytes": 41194,
+      "sha256": "9cbd3dd914e95edb45f9970882cb36f3ae245de3625adada287380624f9af9d3"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2016/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:19.066441+00:00",
+      "bytes": 4866,
+      "sha256": "adf7f6c4845a3d9af5f23c0940893250fd454769c15254299b985e763a67dc88"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2017/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:19.434059+00:00",
+      "bytes": 39956,
+      "sha256": "0742e2397080a4397277b879f639c8b23239ea14393edb745083426e0b84f89c"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2021/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:19.817679+00:00",
+      "bytes": 62282,
+      "sha256": "2e5e01c0ebe9d1ae0ec9af9a9caa71d14f0e3aa83491efc74e3967a0afe11931"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2022/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:20.451712+00:00",
+      "bytes": 64359,
+      "sha256": "5fa6078523c5523e37ca3ebe5c1d52e41e72f80ee93d6f29c8ba56a2552239c5"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2023/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:21.145555+00:00",
+      "bytes": 51950,
+      "sha256": "66c378781e12af292de29ea70a8148d8ea21451f42e25afe2809f309eb5714a2"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2024/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:21.426976+00:00",
+      "bytes": 47589,
+      "sha256": "74aed19a063e4b28760224c6c2ea220de4b9522656c51697f0c3c2d6cb4a82de"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2025/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:21.710186+00:00",
+      "bytes": 63221,
+      "sha256": "55212f2185698899c442ca93c59109920e04c00d8ee8c3f38391f1933897d257"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2026/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:22.189993+00:00",
+      "bytes": 52456,
+      "sha256": "a59390f8b38335280a23f333b287bd0d735eb9a644e5ad2d00f71fcb74622c50"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2027/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:22.508561+00:00",
+      "bytes": 29267,
+      "sha256": "1b2de6f096b5aa4c10eea601bd972a9bc825838e2127005b5b012566506be46c"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2028/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:22.854849+00:00",
+      "bytes": 21628,
+      "sha256": "186e1ef69b8666be14fa2589c7930d58cb611ff8cfb55df965022c847642809d"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2029/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:23.349605+00:00",
+      "bytes": 117907,
+      "sha256": "0e5c65ce4ea8da0e46d82aeaebf91093b6590b016f06000bd5fa34f32d074614"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2031/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:24.057373+00:00",
+      "bytes": 242023,
+      "sha256": "14778d0bb6c9311ce42fe23980513e4e57d207ea64638cbd508b302cf56b452d"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2032/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:24.352417+00:00",
+      "bytes": 22480,
+      "sha256": "2de5d993f26fd16abcfff49c2411827bcbe577b6948c31ab06a45c44db01f286"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2033/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:24.975377+00:00",
+      "bytes": 26484,
+      "sha256": "9ceecb26d0820541b9b11959aee67fbf78a7878886adcdecfa36aea4f5c8689d"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2035/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:25.812237+00:00",
+      "bytes": 182498,
+      "sha256": "043bc3d0bbed99a1593903787f24dd3577d5b428af51f92965b0e6c1799a8b66"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2041/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:26.187704+00:00",
+      "bytes": 113530,
+      "sha256": "5b26b3dca3a41a34f80d4b3cef891b927e4a5d09fc1ef5b60b108ac69d526e3f"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2042/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:26.631586+00:00",
+      "bytes": 83693,
+      "sha256": "55b7c8fce5a987354b315ee82bef404859e2fa325604681cd9fad00c4a879cf5"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2043/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:27.197049+00:00",
+      "bytes": 141218,
+      "sha256": "d14a11c00d522165b4117683de240a31594d5648a445625a8ebf13ee9fec07ec"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2050/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:27.471592+00:00",
+      "bytes": 22679,
+      "sha256": "e559388bcb7d9531cbe28aee6d669ac59c1f867892863dea653c2f51911febda"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2051/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:27.886919+00:00",
+      "bytes": 40503,
+      "sha256": "b9b4731cbc5e2eb54f064111eeabeab0c4684aeb9df5080ce1e949a62956a59a"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2052/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:28.182682+00:00",
+      "bytes": 70103,
+      "sha256": "560c4f94c6049d95d242420b217660d887ffb8a94a0e1379c2e2b4d73d6e5a28"
+    },
+    {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2053/v/37/p/2022",
+      "quando_utc": "2026-11-27T01:56:28.640335+00:00",
+      "bytes": 635,
+      "sha256": "534ec423aa8017a0a08ab6dd1fd5ff7d2de48998caf49d375e1835db13136423"
+    },
+    {
+      "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='ADH_IDHM')",
+      "quando_utc": "2026-11-27T01:56:31.692597+00:00",
+      "bytes": 2412946,
+      "sha256": "fd63b3e65071a83bcf5e70443a019daab99e00d9160b3074bc544c9a061c94a7"
+    },
+    {
+      "url": "http://www.ipeadata.gov.br/api/odata4/Metadados('ADH_IDHM')",
+      "quando_utc": "2026-11-27T01:56:32.120672+00:00",
+      "bytes": 2246,
+      "sha256": "887bd7b69cf21fb07f0a3bc5edbf1eba4eb1e5ab2d9ac7f814c62340b7ac2ed0"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2015_csv.zip",
+      "quando_utc": "2026-11-27T01:56:45.741891+00:00",
+      "bytes": 68243412,
+      "sha256": "4a7c1cc3444c730cfecfbbe0f682072a5efb36e7dafa5ab0f88348766a6d29d4"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2016_csv.zip",
+      "quando_utc": "2026-11-27T01:57:06.687469+00:00",
+      "bytes": 75979354,
+      "sha256": "55476c5591858484db259fdf469bf3787e6042aec96f323eccdb3e35528abb17"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2017_csv.zip",
+      "quando_utc": "2026-11-27T01:57:26.438250+00:00",
+      "bytes": 76907142,
+      "sha256": "c2ab78d74faeefecb2d6546f1992b14522666684e9e0177a67e0d04df9232893"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2018_csv.zip",
+      "quando_utc": "2026-11-27T01:57:47.048578+00:00",
+      "bytes": 71708152,
+      "sha256": "9d9807bde1a745562504473332add042031b43212792d8aba7d746e11b6dd1f4"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2019_csv.zip",
+      "quando_utc": "2026-11-27T01:58:07.699119+00:00",
+      "bytes": 81336392,
+      "sha256": "66501b7348ad77d8e88bcb6306d86dc555496fe65258333440998f2472c66480"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2020_csv.zip",
+      "quando_utc": "2026-11-27T01:58:29.444036+00:00",
+      "bytes": 91585111,
+      "sha256": "ac626dff18876eaa572f724966fb05cd5f42529fc6bdd5507ce5dfbd08146142"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2021_csv.zip",
+      "quando_utc": "2026-11-27T01:58:54.516315+00:00",
+      "bytes": 106736013,
+      "sha256": "6a8fe8077cf11cbf2ae8d783d4b786968de4e7606ca52c2a04c97d864aa89e4f"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2022_csv.zip",
+      "quando_utc": "2026-11-27T01:59:23.843828+00:00",
+      "bytes": 95094331,
+      "sha256": "b8fb61ab39b2408b1eebaeae9ed9d7917122746325352a5ea24cd251b7a7eb90"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2023_csv.zip",
+      "quando_utc": "2026-11-27T01:59:54.078851+00:00",
+      "bytes": 91367216,
+      "sha256": "4409b41e945506fb46b35864f2f2a846e05ba6b650422d69f2fba853b4985621"
+    },
+    {
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2024_csv.zip",
+      "quando_utc": "2026-11-27T02:00:24.545277+00:00",
+      "bytes": 95388395,
+      "sha256": "a68437fc88d7e3be42466aa14d8d766b9855c360f121afc1392ac9f1ff7a795d"
+    }
+  ],
+  "sim": {
+    "2015": {
+      "lidos": 1264175,
+      "fetais": 0,
+      "idade_invalida": 3280,
+      "fora_5_74": 540201,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 720694,
+      "contador_repetido": 976530
+    },
+    "2016": {
+      "lidos": 1309774,
+      "fetais": 0,
+      "idade_invalida": 3179,
+      "fora_5_74": 558455,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 748140,
+      "contador_repetido": 1013415
+    },
+    "2017": {
+      "lidos": 1312663,
+      "fetais": 0,
+      "idade_invalida": 2967,
+      "fora_5_74": 567394,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 742302,
+      "contador_repetido": 1017910
+    },
+    "2018": {
+      "lidos": 1316719,
+      "fetais": 0,
+      "idade_invalida": 2773,
+      "fora_5_74": 570748,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 743198,
+      "contador_repetido": 0
+    },
+    "2019": {
+      "lidos": 1349801,
+      "fetais": 0,
+      "idade_invalida": 2358,
+      "fora_5_74": 597380,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 750063,
+      "contador_repetido": 0
+    },
+    "2020": {
+      "lidos": 1556824,
+      "fetais": 0,
+      "idade_invalida": 2387,
+      "fora_5_74": 667199,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 887238,
+      "contador_repetido": 0
+    },
+    "2021": {
+      "lidos": 1832649,
+      "fetais": 0,
+      "idade_invalida": 2377,
+      "fora_5_74": 733499,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 1096773,
+      "contador_repetido": 0
+    },
+    "2022": {
+      "lidos": 1544266,
+      "fetais": 0,
+      "idade_invalida": 4935,
+      "fora_5_74": 701269,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 838062,
+      "contador_repetido": 0
+    },
+    "2023": {
+      "lidos": 1465610,
+      "fetais": 0,
+      "idade_invalida": 4511,
+      "fora_5_74": 652857,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 808242,
+      "contador_repetido": 0
+    },
+    "2024": {
+      "lidos": 1527369,
+      "fetais": 0,
+      "idade_invalida": 1849,
+      "fora_5_74": 687986,
+      "sem_municipio": 0,
+      "sem_causa": 0,
+      "mantidos": 837534,
+      "contador_repetido": 0
+    }
+  },
+  "erros": []
+}

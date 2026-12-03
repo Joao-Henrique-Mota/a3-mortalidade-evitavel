@@ -1,0 +1,8 @@
+,taxa_evitaveis_padronizada,renda_media_pc,alfabetizacao_pct,esgoto_adequado_pct,pib_per_capita,idhm_2010,pct_mal_definidas
+taxa_evitaveis_padronizada,1.0000,-0.1809,-0.1252,-0.0218,-0.0226,-0.1007,-0.2355
+renda_media_pc,-0.1809,1.0000,0.7941,0.4725,0.4055,0.8620,-0.1897
+alfabetizacao_pct,-0.1252,0.7941,1.0000,0.5385,0.3810,0.8723,-0.0937
+esgoto_adequado_pct,-0.0218,0.4725,0.5385,1.0000,0.1966,0.6061,-0.0378
+pib_per_capita,-0.0226,0.4055,0.3810,0.1966,1.0000,0.3856,-0.0668
+idhm_2010,-0.1007,0.8620,0.8723,0.6061,0.3856,1.0000,-0.1844
+pct_mal_definidas,-0.2355,-0.1897,-0.0937,-0.0378,-0.0668,-0.1844,1.0000

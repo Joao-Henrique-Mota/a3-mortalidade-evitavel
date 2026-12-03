@@ -1,0 +1,18 @@
+{
+  "anomalias": {
+    "limite_inferior": 144.97740000000002,
+    "limite_superior": 497.61979999999994,
+    "n_acima": 61,
+    "n_abaixo": 24,
+    "mediana_pop_outliers": 4385.0,
+    "mediana_pop_geral": 9800.5
+  },
+  "cluster_estabilidade_ari": 0.9682402085910662,
+  "n_prioritarios": 314,
+  "excesso_prioritarios_ano": 20009.037284878497,
+  "prioritarios_perfil": {
+    "externas": 176,
+    "nao_transmissiveis": 71,
+    "infecciosas": 67
+  }
+}
